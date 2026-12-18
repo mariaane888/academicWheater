@@ -46,7 +46,7 @@ git --version
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/marianesantoss2007/academicWheater.git
+git clone https://github.com/mariaane888/academicWheater.git
 cd academicWheater
 ```
 
